@@ -1,0 +1,30 @@
+.title{
+    background-color: green;
+    text-align: center;
+    padding: 10px;
+}
+
+.title h1{
+    color: white;
+    text-align: center;
+}
+
+table{
+    border: 1px solid black;
+    width: 100%;
+}
+
+th{
+    border: 1px solid black;
+}
+
+
+td{
+    border: 1px solid black;
+}
+
+h3{
+    background-color: black;
+    text-align: center;
+    color: white;
+}
